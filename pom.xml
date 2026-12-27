@@ -5,14 +5,17 @@
 
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>dev.drf.nlwords</groupId>
-    <artifactId>nl-words-service</artifactId>
+    <groupId>dev.drf.isekai</groupId>
+    <artifactId>nl-isekai</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <packaging>pom</packaging>
 
     <modules>
-        <!-- modules -->
+        <module>drf-isekai-api</module>
+        <module>drf-isekai-data</module>
+        <module>drf-isekai-service</module>
+        <module>drf-isekai-app</module>
     </modules>
 
     <properties>
