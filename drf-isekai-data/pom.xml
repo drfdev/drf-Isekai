@@ -6,7 +6,7 @@
 
     <parent>
         <groupId>dev.drf.isekai</groupId>
-        <artifactId>nl-isekai</artifactId>
+        <artifactId>drf-isekai</artifactId>
         <version>1.0-SNAPSHOT</version>
     </parent>
 
